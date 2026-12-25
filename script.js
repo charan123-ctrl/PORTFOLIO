@@ -42,8 +42,8 @@ document.getElementById("year").textContent =
 // WhatsApp number: country code + number, no spaces or +.
 // Email: your approved business email.
 
-const whatsappNumber = "91XXXXXXXXXX";
-const emailAddress = "your-business-email@example.com";
+const whatsappNumber = "916398737533";
+const emailAddress = "charansaranv@gmail.com";
 
 
 // WHATSAPP LINK
